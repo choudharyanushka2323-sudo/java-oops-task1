@@ -119,5 +119,5 @@ System.out.println(p.getName());  // Anjali
 
 ## 👤 Author
 
-**[Your Name]**  
-[LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)# java-oops-task1
+**[anushka choudhary]**  
+[LinkedIn](https://www.linkedin.com/in/anushka-choudhary-8529a22a8/?skipRedirect=true) | [GitHub]( https://github.com/choudharyanushka2323-sudo)# java-oops-task1
